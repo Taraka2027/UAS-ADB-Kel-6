@@ -1,0 +1,69 @@
+channel,fitur,kelompok,mean_abs_shap,persen_rata2_abs_residual,persen_rata2_penjualan,n_pohon,n_baris,peringkat
+Distributor,avg_procure_to_order_lag1,Operations,5556.56494140625,14.566906929016113,5.699611246636057,13,132,1
+Distributor,resid_lag4,Lag,4276.95849609375,11.212333679199219,4.387063051145096,13,132,2
+Distributor,avg_unit_price_lag1,Customer Purchase,3082.66796875,8.0814208984375,3.162027117402074,13,132,3
+Distributor,resid_lag2,Lag,2620.586181640625,6.870042324066162,2.688049654986643,13,132,4
+Distributor,avg_ship_to_deliver_lag1,Operations,2032.3458251953125,5.327930450439453,2.0846658402242086,13,132,5
+Distributor,avg_order_to_ship_lag1,Operations,1805.0784912109375,4.7321343421936035,1.8515478138122803,13,132,6
+Distributor,resid_lag1,Lag,1620.9093017578125,4.249322414398193,1.6626374358071918,13,132,7
+Distributor,total_qty_lag1,Customer Purchase,1296.869384765625,3.399829864501953,1.3302555461463692,13,132,8
+Distributor,share_high_disc_lag1,Promotion,1075.3460693359375,2.819091796875,1.1030294103359928,13,132,9
+Distributor,n_products_lag1,Customer Purchase,1065.85009765625,2.7941973209381104,1.0932889776128962,13,132,10
+Distributor,n_orders_lag1,Customer Purchase,745.0265502929688,1.953136920928955,0.7642062586993905,13,132,11
+Distributor,avg_discount_lag1,Promotion,549.823486328125,1.441399097442627,0.5639779538952591,13,132,12
+Distributor,n_customers_lag1,Customer Purchase,0.0,0.0,0.0,13,132,13
+Distributor,avg_qty_per_order_lag1,Customer Purchase,0.0,0.0,0.0,13,132,14
+Distributor,n_stores_lag1,Customer Purchase,0.0,0.0,0.0,13,132,15
+Distributor,n_warehouses_lag1,Operations,0.0,0.0,0.0,13,132,16
+Distributor,n_salesteams_lag1,Operations,0.0,0.0,0.0,13,132,17
+In-Store,avg_procure_to_order_lag1,Operations,782.9185180664062,1.7233762741088867,0.35190841167547837,1,132,1
+In-Store,resid_lag1,Lag,411.5440979003906,0.9058992266654968,0.18498199555200723,1,132,2
+In-Store,avg_unit_price_lag1,Customer Purchase,196.293212890625,0.4320846498012543,0.08823042395474076,1,132,3
+In-Store,n_customers_lag1,Customer Purchase,64.6834487915039,0.14238253235816956,0.02907409800719464,1,132,4
+In-Store,resid_lag2,Lag,32.632328033447266,0.07183095067739487,0.01466767034184468,1,132,5
+In-Store,resid_lag4,Lag,0.0,0.0,0.0,1,132,6
+In-Store,n_orders_lag1,Customer Purchase,0.0,0.0,0.0,1,132,7
+In-Store,total_qty_lag1,Customer Purchase,0.0,0.0,0.0,1,132,8
+In-Store,avg_qty_per_order_lag1,Customer Purchase,0.0,0.0,0.0,1,132,9
+In-Store,n_products_lag1,Customer Purchase,0.0,0.0,0.0,1,132,10
+In-Store,n_stores_lag1,Customer Purchase,0.0,0.0,0.0,1,132,11
+In-Store,avg_discount_lag1,Promotion,0.0,0.0,0.0,1,132,12
+In-Store,share_high_disc_lag1,Promotion,0.0,0.0,0.0,1,132,13
+In-Store,avg_order_to_ship_lag1,Operations,0.0,0.0,0.0,1,132,14
+In-Store,avg_ship_to_deliver_lag1,Operations,0.0,0.0,0.0,1,132,15
+In-Store,n_warehouses_lag1,Operations,0.0,0.0,0.0,1,132,16
+In-Store,n_salesteams_lag1,Operations,0.0,0.0,0.0,1,132,17
+Online,n_orders_lag1,Customer Purchase,745.7171020507812,1.856858253479004,0.466444071172887,7,132,1
+Online,share_high_disc_lag1,Promotion,708.796630859375,1.764925241470337,0.4433504142823842,7,132,2
+Online,avg_unit_price_lag1,Customer Purchase,649.1904296875,1.6165038347244263,0.40606689340657337,7,132,3
+Online,avg_order_to_ship_lag1,Operations,390.9970397949219,0.9735944867134094,0.24456761224455761,7,132,4
+Online,avg_qty_per_order_lag1,Customer Purchase,370.4462890625,0.922422468662262,0.2317131721211805,7,132,5
+Online,resid_lag2,Lag,291.1266784667969,0.7249143123626709,0.18209896589155278,7,132,6
+Online,resid_lag1,Lag,224.78208923339844,0.5597142577171326,0.14060060114007372,7,132,7
+Online,avg_procure_to_order_lag1,Operations,211.85260009765625,0.5275194048881531,0.13251323994897887,7,132,8
+Online,avg_ship_to_deliver_lag1,Operations,169.05267333984375,0.42094630002975464,0.10574199918232154,7,132,9
+Online,avg_discount_lag1,Promotion,156.2834930419922,0.3891506493091583,0.09775491074450682,7,132,10
+Online,total_qty_lag1,Customer Purchase,141.653564453125,0.3527216911315918,0.08860392918166862,7,132,11
+Online,resid_lag4,Lag,109.02688598632812,0.2714802622795105,0.06819602826180322,7,132,12
+Online,n_customers_lag1,Customer Purchase,0.0,0.0,0.0,7,132,13
+Online,n_products_lag1,Customer Purchase,0.0,0.0,0.0,7,132,14
+Online,n_stores_lag1,Customer Purchase,0.0,0.0,0.0,7,132,15
+Online,n_warehouses_lag1,Operations,0.0,0.0,0.0,7,132,16
+Online,n_salesteams_lag1,Operations,0.0,0.0,0.0,7,132,17
+Wholesale,avg_discount_lag1,Promotion,365.0750427246094,1.4646430015563965,0.598682837901331,1,132,1
+Wholesale,resid_lag2,Lag,249.20196533203125,0.9997723698616028,0.4086637604754366,1,132,2
+Wholesale,avg_qty_per_order_lag1,Customer Purchase,181.92398071289062,0.7298600673675537,0.298335279899314,1,132,3
+Wholesale,avg_ship_to_deliver_lag1,Operations,164.27352905273438,0.6590482592582703,0.2693904842998139,1,132,4
+Wholesale,share_high_disc_lag1,Promotion,75.44265747070312,0.3026680648326874,0.12371764428566888,1,132,5
+Wholesale,avg_procure_to_order_lag1,Operations,68.13481140136719,0.2733497619628906,0.1117335820745568,1,132,6
+Wholesale,avg_unit_price_lag1,Customer Purchase,53.086891174316406,0.21297907829284668,0.08705665121998891,1,132,7
+Wholesale,resid_lag1,Lag,31.38125228881836,0.1258983165025711,0.051461795462527715,1,132,8
+Wholesale,total_qty_lag1,Customer Purchase,23.706571578979492,0.09510830044746399,0.03887616486706984,1,132,9
+Wholesale,avg_order_to_ship_lag1,Operations,13.891050338745117,0.055729445070028305,0.022779791727651766,1,132,10
+Wholesale,resid_lag4,Lag,10.629717826843262,0.04264532029628754,0.017431565814991584,1,132,11
+Wholesale,n_customers_lag1,Customer Purchase,0.0,0.0,0.0,1,132,12
+Wholesale,n_orders_lag1,Customer Purchase,0.0,0.0,0.0,1,132,13
+Wholesale,n_products_lag1,Customer Purchase,0.0,0.0,0.0,1,132,14
+Wholesale,n_stores_lag1,Customer Purchase,0.0,0.0,0.0,1,132,15
+Wholesale,n_warehouses_lag1,Operations,0.0,0.0,0.0,1,132,16
+Wholesale,n_salesteams_lag1,Operations,0.0,0.0,0.0,1,132,17

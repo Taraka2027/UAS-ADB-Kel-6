@@ -1,0 +1,11 @@
+{
+  "periode_pertama": "2018-05-28/2018-06-03",
+  "periode_terakhir": "2020-12-28/2021-01-03",
+  "hari_tercakup_minggu_1": 4,
+  "hari_tercakup_minggu_136": 3,
+  "latih": "minggu 1-102 (2018-05-28/2018-06-03 s.d. 2020-05-04/2020-05-10)",
+  "uji": "minggu 103-136 (2020-05-11/2020-05-17 s.d. 2020-12-28/2021-01-03)",
+  "median_diskon_latih": 0.075,
+  "n_pesanan_untuk_median": 5983,
+  "sel_rata2_kosong_sebelum_ffill": 11
+}

@@ -1,0 +1,26 @@
+channel,pengecekan,status,detail
+In-Store,Holt-Winters dilatih hanya pada minggu latih,LULUS,nobs=102
+In-Store,HW one-step: fitted latih identik dengan fit latih (parameter beku),LULUS,
+In-Store,HW one-step tanpa look-ahead (uji perturbasi),LULUS,
+In-Store,"ARIMA(1, 0, 1) dilatih hanya pada minggu latih",LULUS,nobs=102
+In-Store,"ARIMA(1, 0, 1) one-step tanpa look-ahead, parameter beku",LULUS,
+Online,Holt-Winters dilatih hanya pada minggu latih,LULUS,nobs=102
+Online,HW one-step: fitted latih identik dengan fit latih (parameter beku),LULUS,
+Online,HW one-step tanpa look-ahead (uji perturbasi),LULUS,
+Online,"ARIMA(1, 0, 1) dilatih hanya pada minggu latih",LULUS,nobs=102
+Online,"ARIMA(1, 0, 1) one-step tanpa look-ahead, parameter beku",LULUS,
+Distributor,Holt-Winters dilatih hanya pada minggu latih,LULUS,nobs=102
+Distributor,HW one-step: fitted latih identik dengan fit latih (parameter beku),LULUS,
+Distributor,HW one-step tanpa look-ahead (uji perturbasi),LULUS,
+Distributor,"ARIMA(1, 0, 1) dilatih hanya pada minggu latih",LULUS,nobs=102
+Distributor,"ARIMA(1, 0, 1) one-step tanpa look-ahead, parameter beku",LULUS,
+Wholesale,Holt-Winters dilatih hanya pada minggu latih,LULUS,nobs=102
+Wholesale,HW one-step: fitted latih identik dengan fit latih (parameter beku),LULUS,
+Wholesale,HW one-step tanpa look-ahead (uji perturbasi),LULUS,
+Wholesale,"ARIMA(1, 0, 1) dilatih hanya pada minggu latih",LULUS,nobs=102
+Wholesale,"ARIMA(1, 0, 1) one-step tanpa look-ahead, parameter beku",LULUS,
+semua,"Semua fitur = kolom dasar.shift(k), k>=1 (dicek ulang)",LULUS,20 fitur
+In-Store,Baris fit/tuning XGBoost hanya minggu latih,LULUS,minggu 5-102 (98 baris)
+Online,Baris fit/tuning XGBoost hanya minggu latih,LULUS,minggu 5-102 (98 baris)
+Distributor,Baris fit/tuning XGBoost hanya minggu latih,LULUS,minggu 5-102 (98 baris)
+Wholesale,Baris fit/tuning XGBoost hanya minggu latih,LULUS,minggu 5-102 (98 baris)
